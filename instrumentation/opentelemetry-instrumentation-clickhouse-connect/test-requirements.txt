@@ -1,0 +1,9 @@
+clickhouse-connect>=1.0.0
+iniconfig==2.3.0
+packaging==26.2
+pluggy==1.6.0
+pytest==9.0.3
+typing_extensions==4.15.0
+wrapt==1.17.3
+-e opentelemetry-instrumentation
+-e instrumentation/opentelemetry-instrumentation-clickhouse-connect

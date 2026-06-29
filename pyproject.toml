@@ -26,6 +26,7 @@ dependencies = [
   "opentelemetry-instrumentation-cassandra[instruments]",
   "opentelemetry-instrumentation-celery[instruments]",
   "opentelemetry-instrumentation-click[instruments]",
+  "opentelemetry-instrumentation-clickhouse-connect[instruments]",
   "opentelemetry-instrumentation-confluent-kafka[instruments]",
   "opentelemetry-instrumentation-dbapi",
   "opentelemetry-instrumentation-django[instruments]",
@@ -100,6 +101,7 @@ opentelemetry-instrumentation-botocore = { workspace = true }
 opentelemetry-instrumentation-cassandra = { workspace = true }
 opentelemetry-instrumentation-celery = { workspace = true }
 opentelemetry-instrumentation-click = { workspace = true }
+opentelemetry-instrumentation-clickhouse-connect = { workspace = true }
 opentelemetry-instrumentation-confluent-kafka = { workspace = true }
 opentelemetry-instrumentation-dbapi = { workspace = true }
 opentelemetry-instrumentation-django = { workspace = true }
